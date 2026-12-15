@@ -1,14 +1,7 @@
-import { useEffect, useState } from "react";
+import ExpenseForm from './components/ExpenseForm';
 
 export default function App() {
-  const [message, setMessage] = useState("Loading...");
-
-  useEffect(() => {
-    fetch("/api/hello")
-      .then((res) => res.json())
-      .then((data) => setMessage(data.message))
-      .catch(() => setMessage("Couldn't reach the server"));
-  }, []);
-
-  return <h1>{message}</h1>;
+  return (
+    <ExpenseForm />
+  );
 }
